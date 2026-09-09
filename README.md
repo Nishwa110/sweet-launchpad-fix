@@ -1,14 +1,22 @@
-# Welcome to your Lovable project
+# Sign-Up Polish
+
+I have this ZIP folder, It has two parts. 
+Intro screens (PERFECTLY CREATED)
+Sign up page, I need a few changes in it.
+
+When I am opening Sign up page on my phone, I can see the black header half, I want to see it full. pls make it correct
 
 This project was built with [Lovable](https://lovable.dev).
 
+**Live app**: https://sweet-launchpad-fix.lovable.app
+
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/4031acff-c4e1-4ddb-a1f6-bc54b883c221).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +28,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
